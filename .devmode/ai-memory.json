@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "createdAt": "2026-10-30T15:47:48.310Z",
+    "updatedAt": "2026-10-30T15:47:48.311Z",
+    "version": 1
+  },
+  "identity": {
+    "name": "decibal",
+    "path": "C:\\Users\\Admin\\Desktop\\OM GAUTAM\\AI DEVELOPMENT\\PROJECTS\\decibal",
+    "types": [
+      "Electron Desktop App",
+      "Node.js"
+    ],
+    "entryPoint": "./out/main/index.js"
+  },
+  "understanding": {
+    "runtime": "Electron app detected",
+    "packageManager": "package-lock.json found",
+    "hasDependencies": true
+  },
+  "rules": [
+    "Do not touch node_modules or .git",
+    "Always use local, offline resources"
+  ],
+  "state": {
+    "currentFocus": "Initial setup",
+    "lastAction": "Memory bootstrapped automatically"
+  }
+}

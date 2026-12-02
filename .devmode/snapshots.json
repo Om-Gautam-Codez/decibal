@@ -1,0 +1,34 @@
+{
+  "snapshots": [
+    {
+      "id": "snap-1793689190771-9086",
+      "type": "checkpoint",
+      "note": "Save & Exit Checkpoint",
+      "reason": "User initiated Save & Exit",
+      "createdAt": "2026-11-03T06:59:50.872Z",
+      "snapshotPath": "C:\\Users\\Admin\\Desktop\\OM GAUTAM\\AI DEVELOPMENT\\PROJECTS\\decibal\\.devmode\\snapshots\\snap-1793689190771-9086.zip",
+      "fileName": "snap-1793689190771-9086.zip",
+      "sizeBytes": 83935
+    },
+    {
+      "id": "snap-1793619145771-5090",
+      "type": "checkpoint",
+      "note": "Save & Exit Checkpoint",
+      "reason": "User initiated Save & Exit",
+      "createdAt": "2026-11-02T11:32:25.937Z",
+      "snapshotPath": "C:\\Users\\Admin\\Desktop\\OM GAUTAM\\AI DEVELOPMENT\\PROJECTS\\decibal\\.devmode\\snapshots\\snap-1793619145771-5090.zip",
+      "fileName": "snap-1793619145771-5090.zip",
+      "sizeBytes": 83888
+    },
+    {
+      "id": "snap-1793381321938-3821",
+      "type": "checkpoint",
+      "note": "Save & Exit Checkpoint",
+      "reason": "User initiated Save & Exit",
+      "createdAt": "2026-10-30T17:28:41.985Z",
+      "snapshotPath": "C:\\Users\\Admin\\Desktop\\OM GAUTAM\\AI DEVELOPMENT\\PROJECTS\\decibal\\.devmode\\snapshots\\snap-1793381321938-3821.zip",
+      "fileName": "snap-1793381321938-3821.zip",
+      "sizeBytes": 83638
+    }
+  ]
+}

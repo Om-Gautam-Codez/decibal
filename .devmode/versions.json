@@ -1,0 +1,20 @@
+[
+  {
+    "checkpointId": "chk-1793381321937",
+    "snapshotId": "snap-1793381321938-3821",
+    "timestamp": "2026-10-30T17:28:41.987Z",
+    "sessionState": "none"
+  },
+  {
+    "checkpointId": "chk-1793619145769",
+    "snapshotId": "snap-1793619145771-5090",
+    "timestamp": "2026-11-02T11:32:25.941Z",
+    "sessionState": "none"
+  },
+  {
+    "checkpointId": "chk-1793689190769",
+    "snapshotId": "snap-1793689190771-9086",
+    "timestamp": "2026-11-03T06:59:50.876Z",
+    "sessionState": "none"
+  }
+]

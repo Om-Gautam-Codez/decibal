@@ -1,0 +1,1 @@
+export const playlistApi = window.decibal.playlist
